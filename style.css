@@ -1,0 +1,17 @@
+h1{
+    color: cornflowerblue;
+    text-align: center;
+}
+.contenedor {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+
+}
+.contenedor img{
+    width: 200%;
+    height: auto;
+    display: block;
+    text-align: center;
+
+}
